@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website for Salman Tahir, Cloud Engineer specializing in AWS, automation, and reliability."
+    />
+    <title>Salman Tahir | Cloud Engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#home">Salman Tahir</a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container" aria-labelledby="hero-title">
+        <p class="eyebrow">Cloud Engineer</p>
+        <h1 id="hero-title">Building resilient, secure, and scalable cloud platforms.</h1>
+        <p>
+          I design and automate production infrastructure with a strong focus on cost optimization,
+          observability, and developer velocity.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#contact">Get in Touch</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>
+          I am a cloud-focused engineer with experience in infrastructure as code, CI/CD pipelines,
+          container orchestration, and production operations.
+        </p>
+      </section>
+
+      <section id="skills" class="section container" aria-labelledby="skills-title">
+        <h2 id="skills-title">Core Skills</h2>
+        <ul class="chip-list" role="list">
+          <li>AWS</li>
+          <li>Terraform</li>
+          <li>Kubernetes</li>
+          <li>Docker</li>
+          <li>GitHub Actions</li>
+          <li>Linux</li>
+          <li>Python</li>
+          <li>Monitoring &amp; Alerting</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title">
+        <h2 id="projects-title">Featured Projects</h2>
+        <div class="project-grid">
+          <article class="card">
+            <h3>Multi-Environment IaC Platform</h3>
+            <p>
+              Built reusable Terraform modules for networking, compute, and monitoring across dev,
+              staging, and production.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Kubernetes Deployment Pipeline</h3>
+            <p>
+              Implemented automated build, security scan, and progressive deployment workflows using
+              GitHub Actions.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Cloud Cost Dashboard</h3>
+            <p>
+              Created a reporting pipeline to track spend, detect anomalies, and surface optimization
+              opportunities.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Interested in working together? Reach out via email.</p>
+        <a class="contact-link" href="mailto:salman@example.com">salman@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Salman Tahir. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
